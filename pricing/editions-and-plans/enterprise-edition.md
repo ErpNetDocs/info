@@ -133,6 +133,7 @@ This ensures your business scales in a **flexible and seamless manner** dependin
 |**[Single sign-on (SSO)](~/features/integrations/sso-microsoft-entra-id-login.md)**|(optional)|✔|✔|
 |**PRICE**|**Standard**|**Premium**|**Corporate**|
 |Price per month|Price available at request|Price available at request|Price available at request|
+|**First-Year Discounts: -15%**|**Applies with annual billing**|**Applies with annual billing**|**Applies with annual billing**|**Applies with annual billing**|
 
 # Get @@name for your organization
 
