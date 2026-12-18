@@ -38,6 +38,12 @@ Use this section to read more about the different modules and features of @@name
 * [Integrations](~/features/integrations/index.md) - built-in integrations with external services.
 * [Third-party apps](~/features/third-party-apps/index.md) - third-party apps developed for the @@name platform.
 
+## Solutions
+
+Explore [solutions](~/solutions/index.md) based on @@name and Operator.net.
+
+* [Real Estate Manager](~/solutions/real-estate-manager/index.md) - manage properties, clients, sales activities, contracts, and payments.
+
 ## Information
 
 This section contains general information about the platform, including ways to try it, account setup, hosting, and answers to common questions.
