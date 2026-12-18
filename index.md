@@ -40,9 +40,9 @@ Use this section to read more about the different modules and features of @@name
 
 ## Solutions
 
-Explore [solutions](~/solutions/index.md) based on @@name and Operator.net.
+Explore solutions based on @@name and Operator.net.
 
-* [Real Estate Manager](~/solutions/real-estate-manager/index.md) - manage properties, clients, sales activities, contracts, and payments.
+* [Real Estate Manager](~/solutions/real-estate-manager/index.md) - manage real estate properties, clients, sales activities, contracts, and payments.
 
 ## Information
 
