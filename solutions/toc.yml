@@ -1,5 +1,6 @@
 - name: Overview
   href: index.md
 - name: Real Estate Manager
-  href: real-estate-manager/index.md
+  href: real-estate-manager/toc.yml
+  topicHref: real-estate-manager/index.md
   
