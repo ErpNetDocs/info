@@ -3,6 +3,8 @@ pdfFileName: Info.pdf
 items:
 - name: Features
   href: features/toc.yml
+- name: Solutions
+  href: solutions/toc.yml
 - name: Information
   href: information/toc.yml
 - name: Pricing
